@@ -1,0 +1,23 @@
+@startuml utils-tree-search-class-diagram
+
+title libcpplog utils tree search class diagram
+
+interface "Search<TNode>" as Search {
+	== public ==
+	+ operator()(TNode::TIdentifier, TNode) : bool
+}
+
+class "DFS<TNode>" as DFS {
+	== public ==
+	+ operator()(TNode::TIdentifier, TNode) : bool
+}
+
+class "BFS<TNode>" as BFS {
+	== public ==
+	+ operator()(TNode::TIdentifier, TNode) : bool
+}
+
+Search <|.. DFS 
+Search <|.. BFS
+
+@enduml
