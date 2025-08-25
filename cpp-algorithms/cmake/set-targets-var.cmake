@@ -1,0 +1,1 @@
+set(cpp_algorithms_TARGETS cpp-algorithms-targets)
