@@ -1,0 +1,44 @@
+@startuml math-compare-class-diagram
+
+title math compare class diagram
+
+struct epsilon {
+    == public constants ==
+    + floatDefault : const float
+    + doubleDefault : const double
+    + longDoubleDefault : const long double
+    == public getter template ==
+    + defaultValue<T>() : const T
+}
+
+class "EpsilonBasedComparator<T>" as EpsilonBasedComparator {
+	== public ==
+    + EpsilonBasedComparator()
+    + EpsilonBasedComparator(T)
+    + getEpsilon() : T
+    == private ==
+    - epsilon : T
+}
+
+class "AlmostEqual<T>" as AlmostEqual {
+	== public ==
+    + operator()(T a, T b) : bool
+}
+
+class "AlmostGreater<T>" as AlmostGreater {
+	== public ==
+    + operator()(T a, T b) : bool	
+}
+
+class "AlmostLess<T>" as AlmostLess {
+	== public ==
+    + operator()(T a, T b) : bool	
+}
+
+EpsilonBasedComparator --> epsilon
+
+AlmostEqual --|> EpsilonBasedComparator
+AlmostGreater --|> EpsilonBasedComparator
+AlmostLess --|> EpsilonBasedComparator
+
+@enduml
