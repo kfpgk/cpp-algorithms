@@ -54,7 +54,7 @@ namespace algorithms::math::compare::unit_test {
 		bool exceptionThrown = false;
 
 		try {
-			EpsilonBasedComparator<float> comparator(0.0f);
+			EpsilonBasedComparator comparator(0.0f);
 		} catch (const std::invalid_argument&) {
 			exceptionThrown = true;
 		}
