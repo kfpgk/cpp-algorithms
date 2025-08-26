@@ -43,6 +43,7 @@ namespace cpp_algorithms::math::compare {
      *
      * @param a First number
      * @param b Second number
+	 * @param epsilon The tolerance for floating point comparison (optional)
      *
      * @return true if a is equal to b within epsilon tolerance, false otherwise
      */
