@@ -1,0 +1,14 @@
+@startuml math-class-diagram
+
+title math class diagram
+
+class "Average<TRange, TResult>" as Average {
+	== public ==
+	+ operator()(const TRange&) : TResult
+}
+
+package compare {
+
+}
+
+@enduml
