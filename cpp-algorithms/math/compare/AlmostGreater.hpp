@@ -38,6 +38,17 @@ namespace cpp_algorithms::math::compare {
 
     };
 
+    /**
+     * @brief Compare if a is greater than b
+     *
+     * @param a First number
+     * @param b Second number
+     *
+     * @return true if a is greater than b within epsilon tolerance, false otherwise
+     */
+    template<std::floating_point T>
+    bool almostGreater(T a, T b, T epsilon = epsilon::defaultValue<T>());
+
 }
 
 #include <cpp-algorithms/math/compare/AlmostGreater.tpp>

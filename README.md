@@ -30,12 +30,13 @@ This repository holds the source code, documentation and tests for the `C++` alg
 - Header-only library
 - Generic design for high flexibility
 - Functor based design for high compatibility with `std::algorithm` library
+- Free standing wrapper functions for easy usage
 - Usage via installation or as (git) submodule as part of your project
 - Search algorithms operating on objects of the cpp-data-structures library
 
 ## Usage
 
-This usage section is divided into a setup (cmake integration) and a 
+This usage section is divided into a setup (cmake integration) and a demonstration of library features with example code.
 
 ### CMake Integration
 

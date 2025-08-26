@@ -2,40 +2,57 @@
 
 title math compare class diagram
 
-struct epsilon {
-    == public constants ==
-    + floatDefault : const float
-    + doubleDefault : const double
-    + longDoubleDefault : const long double
-    == public getter template ==
-    + defaultValue<T>() : const T
-}
+package compare {
 
-class "EpsilonBasedComparator<T>" as EpsilonBasedComparator {
-	== public ==
-    + EpsilonBasedComparator()
-    + EpsilonBasedComparator(T)
-    + getEpsilon() : T
-    == private ==
-    - epsilon : T
-}
+    object epsilon <<namespace>> {
+        == public constants ==
+        + floatDefault : const float
+        + doubleDefault : const double
+        + longDoubleDefault : const long double
+        == public function template ==
+        + defaultValue<T>() : const T
+    }
 
-class "AlmostEqual<T>" as AlmostEqual {
-	== public ==
-    + operator()(T a, T b) : bool
-}
+    class "EpsilonBasedComparator<T>" as EpsilonBasedComparator {
+        == public ==
+        + EpsilonBasedComparator()
+        + EpsilonBasedComparator(T)
+        + getEpsilon() : T
+        == private ==
+        - epsilon : T
+    }
 
-class "AlmostGreater<T>" as AlmostGreater {
-	== public ==
-    + operator()(T a, T b) : bool	
-}
+    class "AlmostEqual<T>" as AlmostEqual {
+        == public ==
+        + operator()(T a, T b) : bool
+    }
 
-class "AlmostLess<T>" as AlmostLess {
-	== public ==
-    + operator()(T a, T b) : bool	
+    object "almostEqual<T>(T a, T b) : bool" as almostEqual <<function>> 
+    hide almostEqual Attributes
+
+    class "AlmostGreater<T>" as AlmostGreater {
+        == public ==
+        + operator()(T a, T b) : bool	
+    }
+
+    object "almostGreater<T>(T a, T b) : bool" as almostGreater <<function>> 
+    hide almostGreater Attributes
+
+    class "AlmostLess<T>" as AlmostLess {
+        == public ==
+        + operator()(T a, T b) : bool	
+    }
+
+    object "almostLess<T>(T a, T b) : bool" as almostLess <<function>> 
+    hide almostLess Attributes
+
 }
 
 EpsilonBasedComparator --> epsilon
+
+almostEqual --> AlmostEqual
+almostGreater --> AlmostGreater
+almostLess --> AlmostLess
 
 AlmostEqual --|> EpsilonBasedComparator
 AlmostGreater --|> EpsilonBasedComparator

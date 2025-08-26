@@ -32,11 +32,22 @@ namespace cpp_algorithms::math::compare {
          * @param a First number
          * @param b Second number
          * 
-         * @return true if a is euqal to b within epsilon tolerance, false otherwise
+         * @return true if a is equal to b within epsilon tolerance, false otherwise
          */
         [[nodiscard]] bool operator()(T a, T b) const;
 
     };
+
+    /**
+     * @brief Compare two floating point numbers for equality
+     *
+     * @param a First number
+     * @param b Second number
+     *
+     * @return true if a is equal to b within epsilon tolerance, false otherwise
+     */
+	template<std::floating_point T>
+    bool almostEqual(T a, T b, T epsilon = epsilon::defaultValue<T>());
 
 }
 

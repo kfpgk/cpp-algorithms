@@ -14,4 +14,9 @@ namespace cpp_algorithms::math::compare {
         return (a - b) > EpsilonBasedComparator<T>::getEpsilon();
     }
 
+    template<std::floating_point T>
+    bool almostGreater(T a, T b, T epsilon) {
+        return AlmostGreater<T>(epsilon)(a, b);
+    }
+
 }

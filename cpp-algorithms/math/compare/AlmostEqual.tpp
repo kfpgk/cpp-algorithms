@@ -15,4 +15,9 @@ namespace cpp_algorithms::math::compare {
         return std::fabs(a - b) < EpsilonBasedComparator<T>::getEpsilon();
     }
 
+    template<std::floating_point T>
+    bool almostEqual(T a, T b, T epsilon) {
+        return AlmostEqual<T>(epsilon)(a, b);
+    }
+
 }
