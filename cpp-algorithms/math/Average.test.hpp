@@ -1,6 +1,6 @@
 #pragma once
 
-namespace algorithms::math::unit_test {
+namespace cpp_algorithms::math::unit_test {
 
 	/**
 	 * @brief Unit test for the Average calculation
@@ -27,5 +27,10 @@ namespace algorithms::math::unit_test {
 		 * @brief Test the average calculation with a single element range
 		 */
 		void testAverageWithSingleElementRange() const;
+
+		/**
+		 * @brief Test free standing function
+		 */
+		void testFreeStandingFunction() const;
 	};
 } 
