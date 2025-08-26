@@ -1,6 +1,6 @@
 #pragma once
 
-namespace algorithms::math::compare::unit_test {
+namespace cpp_algorithms::math::compare::unit_test {
 
 	/**
 	 * @brief Unit test for the AlmostGreater operation

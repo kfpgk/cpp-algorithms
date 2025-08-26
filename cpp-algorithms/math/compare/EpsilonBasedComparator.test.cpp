@@ -8,7 +8,7 @@
 
 int main(int argc, char* argv[]) {
 
-	algorithms::math::compare::unit_test::EpsilonBasedComparatorTest test;
+	cpp_algorithms::math::compare::unit_test::EpsilonBasedComparatorTest test;
 
 	test.testGetEpsilonDefault();
 	test.testGetEpsilonCustom();
@@ -21,7 +21,7 @@ int main(int argc, char* argv[]) {
 	return 0;
 }
 
-namespace algorithms::math::compare::unit_test {
+namespace cpp_algorithms::math::compare::unit_test {
 
 	void EpsilonBasedComparatorTest::testGetEpsilonDefault() const {
 		std::cout << std::source_location::current().file_name()

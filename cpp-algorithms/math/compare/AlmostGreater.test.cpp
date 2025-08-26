@@ -7,7 +7,7 @@
 
 int main(int argc, char* argv[]) {
 
-    algorithms::math::compare::unit_test::AlmostGreaterTest test;
+    cpp_algorithms::math::compare::unit_test::AlmostGreaterTest test;
 
     test.testFloatCompareGreater();
     test.testFloatCompareWithinEpsilon();
@@ -19,7 +19,7 @@ int main(int argc, char* argv[]) {
     return 0;
 }
 
-namespace algorithms::math::compare::unit_test {
+namespace cpp_algorithms::math::compare::unit_test {
 
     void AlmostGreaterTest::testFloatCompareGreater() const {
         std::cout << std::source_location::current().file_name()

@@ -4,7 +4,7 @@
 
 #include <concepts>
 
-namespace algorithms::math::compare {
+namespace cpp_algorithms::math::compare {
 
     /**
      * @brief Functor to compare if a is greater than b with epsilon tolerance

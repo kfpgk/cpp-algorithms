@@ -3,7 +3,7 @@
 #include <concepts>
 #include <stdexcept>
 
-namespace algorithms::math::compare {
+namespace cpp_algorithms::math::compare {
 
     template<std::floating_point T>
     EpsilonBasedComparator<T>::EpsilonBasedComparator(T epsilon) : epsilon(epsilon) {

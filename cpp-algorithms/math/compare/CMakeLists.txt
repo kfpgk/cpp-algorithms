@@ -10,7 +10,7 @@ if(BUILD_UNIT_TESTS)
             cpp-algorithms
     )
     add_test(
-        NAME "UT algorithms::math::compare::EpsilonBasedComparator"
+        NAME "UT cpp_algorithms::math::compare::EpsilonBasedComparator"
         COMMAND EpsilonBasedComparator_test
     )
 
@@ -23,7 +23,7 @@ if(BUILD_UNIT_TESTS)
             cpp-algorithms
     )
     add_test(
-        NAME "UT algorithms::math::compare::AlmostEqual"
+        NAME "UT cpp_algorithms::math::compare::AlmostEqual"
         COMMAND AlmostEqual_test
     )
 
@@ -36,7 +36,7 @@ if(BUILD_UNIT_TESTS)
             cpp-algorithms
     )
     add_test(
-        NAME "UT algorithms::math::compare::AlmostGreater"
+        NAME "UT cpp_algorithms::math::compare::AlmostGreater"
         COMMAND AlmostGreater_test
     )
 
@@ -49,7 +49,7 @@ if(BUILD_UNIT_TESTS)
             cpp-algorithms
     )
     add_test(
-        NAME "UT algorithms::math::compare::AlmostLess"
+        NAME "UT cpp_algorithms::math::compare::AlmostLess"
         COMMAND AlmostLess_test
     )
 

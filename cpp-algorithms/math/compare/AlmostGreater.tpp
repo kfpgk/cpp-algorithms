@@ -2,7 +2,7 @@
 #include <cmath>
 #include <concepts>
 
-namespace algorithms::math::compare {
+namespace cpp_algorithms::math::compare {
 
     template<std::floating_point T>
     AlmostGreater<T>::AlmostGreater(T epsilon) : EpsilonBasedComparator<T>(epsilon) {}

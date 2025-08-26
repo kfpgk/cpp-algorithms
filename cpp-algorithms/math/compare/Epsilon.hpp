@@ -1,6 +1,6 @@
 #pragma once
 
-namespace algorithms::math::compare::epsilon {
+namespace cpp_algorithms::math::compare::epsilon {
 
     // @brief Default value for float epsilon
     constexpr float floatDefault = 1e-6f;

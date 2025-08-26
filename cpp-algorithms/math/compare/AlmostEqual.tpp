@@ -3,7 +3,7 @@
 #include <cmath>
 #include <concepts>
 
-namespace algorithms::math::compare {
+namespace cpp_algorithms::math::compare {
 
     template<std::floating_point T>
     AlmostEqual<T>::AlmostEqual(T epsilon) : EpsilonBasedComparator<T>(epsilon) {}

@@ -7,7 +7,7 @@
 
 int main(int argc, char* argv[]) {
 
-	algorithms::math::compare::unit_test::AlmostEqualTest test;
+	cpp_algorithms::math::compare::unit_test::AlmostEqualTest test;
 
 	test.testFloatCompareEqual();
 	test.testFloatCompareWithinEpsilon();
@@ -19,7 +19,7 @@ int main(int argc, char* argv[]) {
 	return 0;
 }
 
-namespace algorithms::math::compare::unit_test {
+namespace cpp_algorithms::math::compare::unit_test {
 
 	void AlmostEqualTest::testFloatCompareEqual() const {
 		std::cout << std::source_location::current().file_name()

@@ -1,6 +1,6 @@
 #include <cpp-algorithms/math/compare/Epsilon.hpp>
 
-namespace algorithms::math::compare::epsilon {
+namespace cpp_algorithms::math::compare::epsilon {
 
     template<>
     constexpr float defaultValue<float>() {

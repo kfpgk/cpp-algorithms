@@ -4,7 +4,7 @@
 
 #include <concepts>
 
-namespace algorithms::math::compare {
+namespace cpp_algorithms::math::compare {
 
     /**
      * @brief Base class for epsilon-based comparison classes
