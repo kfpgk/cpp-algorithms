@@ -54,3 +54,4 @@ endif()
 
 add_subdirectory("math")
 add_subdirectory("search")
+add_subdirectory("type_traits")

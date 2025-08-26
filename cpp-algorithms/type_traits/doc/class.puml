@@ -1,0 +1,19 @@
+@startuml type_traits-class-diagram
+
+title type_traits class diagram
+
+package type_traits {
+
+    class GetPrimitiveRep {
+        == public ==
+        operator()<T>(const T&) : auto
+    }
+
+    object "getPrimitiveRep<T>(const T&) : auto" as getPrimitiveRep <<function>>
+    hide getPrimitiveRep attributes
+    hide getPrimitiveRep methods
+
+}
+
+
+@enduml
