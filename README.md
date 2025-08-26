@@ -107,7 +107,7 @@ All 3 functions are templates and can be used with any floating point type (`flo
 // Header for floating point comparison for equality
 #include <cpp-algorithms/math/compare/AlmostEqual.hpp>
 
-namespace cmp = algorithms::math::compare;
+namespace cmp = cpp_algorithms::math::compare;
 
 cmp::AlmostEqual<float> almostEqual{ 1e-3f };
 
