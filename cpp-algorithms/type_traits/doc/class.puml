@@ -15,5 +15,7 @@ package type_traits {
 
 }
 
+getPrimitiveRep -> GetPrimitiveRep
+
 
 @enduml
