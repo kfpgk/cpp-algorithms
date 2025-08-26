@@ -18,6 +18,7 @@ int main(int argc, char* argv[]) {
 
 	test.testFloatCmpWithLongDoubleEpsilon();
 
+	std::cout << "UT: cpp_algorithms::math::compare::EpsilonBasedComparator passed." << std::endl;
 	return 0;
 }
 

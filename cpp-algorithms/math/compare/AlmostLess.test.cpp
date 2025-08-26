@@ -19,6 +19,7 @@ int main(int argc, char* argv[]) {
 	test.testFreeStandingFunction();
 	test.testFreeStandingFunctionCustomEpsilon();
 
+	std::cout << "UT: cpp_algorithms::math::compare::AlmostLess passed." << std::endl;
 	return 0;
 }
 
