@@ -1,15 +1,15 @@
 # Set path to subdirectory holding cmake scripts
-set(cpp_algorithms_cmake_code_dir "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 
 # Set global variables needed for installation and packaging
 # Installation directories (esp. xxx_INSTALL_INCLUDEDIR) are also used by
 # consumers. Refer to target_include_directories()'s INSTALL_INTERFACE.
 if(cpp_algorithms_STANDALONE_BUILD)
-    include("${cpp_algorithms_cmake_code_dir}/set-install-dirs-standalone.cmake")
+    include("set-install-dirs-standalone")
 else()
-    include("${cpp_algorithms_cmake_code_dir}/set-install-dirs-submodule.cmake")
+    include("set-install-dirs-submodule")
 endif()
-include("${cpp_algorithms_cmake_code_dir}/set-targets-var.cmake")
+include("set-targets-var")
 
 # Header only library target
 add_library(cpp-algorithms INTERFACE)
@@ -44,9 +44,9 @@ target_include_directories(cpp-algorithms
         $<INSTALL_INTERFACE:${cpp_algorithms_cmake_code_dir_INSTALL_INCLUDEDIR}>
 )
 
-include("${cpp_algorithms_cmake_code_dir}/install.cmake")
+include("install")
 
-include("${cpp_algorithms_cmake_code_dir}/create-package.cmake")
+include("create-package")
 
 if(BUILD_UNIT_TESTS)
     enable_testing()
