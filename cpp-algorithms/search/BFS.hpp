@@ -1,9 +1,8 @@
 #pragma once
 
-#include <cpp-algorithms/search/Search.hpp>
-#include <cpp-algorithms/search/Searchable.hpp>
+#include <cpp-algorithms/concepts/NodeConcept.hpp>
 
-namespace algorithms::search {
+namespace cpp_algorithms::search {
 
 	/**
 	 * @brief Implementation of the search interface using a depth-first search
@@ -11,9 +10,9 @@ namespace algorithms::search {
 	 * @details
 	 * Patterns:
 	 *  - Strategy
+	 *  - Functor
 	 */
-	template<Searchable TNode>
-	class BFS : public Search<TNode> {
+	class BFS {
 
 	public:
 		/**
@@ -22,9 +21,12 @@ namespace algorithms::search {
 		 * @param[in] id The identifier of the node to be searched
 		 * @param[in] root The root node of the tree
 		 *
+		 * @tparam TNode The type of the node
+		 * 
 		 * @return True if found, false otherwise
 		 */
-		bool operator()(const TNode::Identifier& id, const TNode& root) override;
+		template<concepts::NodeConcept TNode>
+		bool operator()(const TNode::Identifier& id, const TNode& root);
 	};
 
 }

@@ -1,9 +1,9 @@
 #include <cpp-algorithms/search/DFS.hpp>
-#include <cpp-algorithms/search/Searchable.hpp>
+#include <cpp-algorithms/concepts/NodeConcept.hpp>
 
 #include <stack>
 
-namespace algorithms::search {
+namespace cpp_algorithms::search {
 	
     /**
      * @brief Search for a node in the tree
@@ -19,8 +19,8 @@ namespace algorithms::search {
      * 
      * This DFS algorithm uses left-to-right traversal
      */
-	template <Searchable TNode>
-	bool DFS<TNode>::operator()(const TNode::Identifier& id, const TNode& root) {
+	template <concepts::NodeConcept TNode>
+	bool DFS::operator()(const TNode::Identifier& id, const TNode& root) {
         std::stack<const TNode*> stack;
         stack.push(&root);
 

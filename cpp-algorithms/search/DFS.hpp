@@ -1,30 +1,32 @@
 #pragma once
 
-#include <cpp-algorithms/search/Search.hpp>  
-#include <cpp-algorithms/search/Searchable.hpp>
+#include <cpp-algorithms/concepts/NodeConcept.hpp>
  
-namespace algorithms::search {
+namespace cpp_algorithms::search {
 
 	/**  
 	 * @brief Implementation of the search interface using a depth-first search  
 	 *   
 	 * @details  
 	 * Patterns:  
-	 *  - Strategy  
+	 *  - Strategy
+	 *  - Functor
 	 */  
-	template<Searchable TNode>
-	class DFS : public Search<TNode> {  
+	class DFS {  
 
 	public:  
-		/**  
-	     * @brief Search for a node in the tree  
-	     *  
-	     * @param[in] id The identifier of the node to be searched  
-	     * @param[in] root The root node of the tree  
-	     *  
-	     * @return True if found, false otherwise  
-	     */  
-		bool operator()(const TNode::Identifier& id, const TNode& root) override;  
+		/**
+		 * @brief Search for a node in the tree
+		 *
+		 * @param[in] id The identifier of the node to be searched
+		 * @param[in] root The root node of the tree
+		 *
+		 * @tparam TNode The type of the node
+		 *
+		 * @return True if found, false otherwise
+		 */
+		template<concepts::NodeConcept TNode>
+		bool operator()(const TNode::Identifier& id, const TNode& root);  
 	};  
 
 }  

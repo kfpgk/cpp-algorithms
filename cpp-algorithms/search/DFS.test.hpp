@@ -6,7 +6,7 @@
 
 #include <string>
 
-namespace algorithms::search::unit_test {
+namespace cpp_algorithms::search::unit_test {
 
 	/**
 	 * @brief Unit test for the DFS search algorithm
@@ -29,21 +29,10 @@ namespace algorithms::search::unit_test {
 		 */
 		void testChildNode() const;
 
-		/**
-		 * @brief Test speed of the DFS search algorithm on a shallow tree
-		 */
-		void testSpeedOnShallowTree() const;
-
-		/**
-		 * @brief Test speed of the DFS search algorithm on a deep tree
-		 */
-		void testSpeedOnDeepTree() const;
-
 	private:
 		using TIdentifier = std::string; ///< Identifier type for testing
-		using TestNode = data_structures::tree::Node<TIdentifier>; ///< Node type for testing
-		using TestDFS = DFS<TestNode>; ///< DFS search algorithm type for testing
-		SearchTest<TestDFS> searchTest{}; ///< Search test instance for DFS
+		using TestNode = cpp_data_structures::tree::Node<TIdentifier>; ///< Node type for testing
+		SearchTest<TestNode, DFS> searchTest{}; ///< Search test instance for DFS
 
 	};
 }

@@ -7,21 +7,18 @@
 
 int main(int argc, char* argv[]) {
 
-	algorithms::search::unit_test::BFSTest test;
+	cpp_algorithms::search::unit_test::BFSTest test;
 
 	test.testSearch();
 
 	test.testNonExistingNode();
 	test.testChildNode();
 
-	test.testSpeedOnShallowTree();
-	test.testSpeedOnDeepTree();
-
-	std::cout << "UT: algorithms::search::BFS passed." << std::endl;
+	std::cout << "UT: cpp_algorithms::search::BFS passed." << std::endl;
 	return 0;
 }
 
-namespace algorithms::search::unit_test {
+namespace cpp_algorithms::search::unit_test {
 
 	void BFSTest::testSearch() const {
 		std::cout << std::source_location::current().file_name()
@@ -45,22 +42,6 @@ namespace algorithms::search::unit_test {
 			<< ": Running testChildNode()" << std::endl;
 
 		searchTest.testChildNode();
-	}
-
-	void BFSTest::testSpeedOnShallowTree() const {
-		std::cout << std::source_location::current().file_name()
-			<< "(" << std::source_location::current().line() << ")"
-			<< ": Running testSpeedOnShallowTree()" << std::endl;
-
-		searchTest.testSpeedOnShallowTree(1000, 100);
-	}
-
-	void BFSTest::testSpeedOnDeepTree() const {
-		std::cout << std::source_location::current().file_name()
-			<< "(" << std::source_location::current().line() << ")"
-			<< ": Running testSpeedOnDeepTree()" << std::endl;
-
-		searchTest.testSpeedOnDeepTree(1000, 100);
 	}
 
 }

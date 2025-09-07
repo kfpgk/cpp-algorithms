@@ -1,23 +1,37 @@
-@startuml utils-tree-search-class-diagram
+@startuml search-class-diagram
 
-title libcpplog utils tree search class diagram
+title search class diagram
 
-interface "Search<TNode>" as Search {
-	== public ==
-	+ operator()(TNode::TIdentifier, TNode) : bool
+package search {
+	class DFS {
+		== public ==
+		+ operator()<TNode>(TNode::TIdentifier, TNode) : bool
+	}
+
+	class BFS {
+		== public ==
+		+ operator()<TNode>(TNode::TIdentifier, TNode) : bool
+	}
 }
 
-class "DFS<TNode>" as DFS {
-	== public ==
-	+ operator()(TNode::TIdentifier, TNode) : bool
+package concepts {
+	object NodeConcept <<concept>> {
+		== requires ==
+		typename T::Identifier;
+		getId() : Identifier
+		getChildNodes() : []
+	}
+
+
+	object GraphConcept <<concept>> {
+		== requires ==
+		typename T::NodeId;
+		getAllNodes() : []
+		getNeighbors(NodeId) : []
+	}
 }
 
-class "BFS<TNode>" as BFS {
-	== public ==
-	+ operator()(TNode::TIdentifier, TNode) : bool
-}
-
-Search <|.. DFS 
-Search <|.. BFS
+BFS --> NodeConcept : "TNode requires"
+DFS --> NodeConcept : "TNode requires"
 
 @enduml
