@@ -171,10 +171,8 @@ Set the `BUILD_UNIT_TESTS` option to build unit tests.
 
 ```shell
 cd cpp-algorithms
-mkdir -p build/release
-cd build/release
-cmake -DBUILD_UNIT_TESTS=ON ../..
-cmake --build .
+cmake -B build/release -DBUILD_UNIT_TESTS=ON
+cmake --build build/release
 ```
 
 Run the tests using `ctest`
@@ -203,15 +201,13 @@ Use `-DCMAKE_INSTALL_PREFIX` only if you do not want to install to the default l
 
 ```powershell
 Set-Location -path cpp-algorithms
-New-Item -name build\release -ItemType Directory -Force
-Set-Location build\release
-cmake ..\.. -DCMAKE_INSTALL_PREFIX=<absolute-path-to-installation-dir>
-cmake --build . --config Release
+cmake -B build\release -DCMAKE_INSTALL_PREFIX=<absolute-path-to-installation-dir>
+cmake --build build\release --config Release
 ```
 Installation may require admin privileges depending on install location. If so, use an <em>administrator</em> `powershell` or `cmd` for the install command.
 
 ```powershell
-cmake --build . --target install --config Release
+cmake --build build\release --target install --config Release
 ```
 
 <a id="directory-structure"></a>
