@@ -32,7 +32,6 @@ else()
     )
 endif()
 
-
 # Propagate include directories
 target_include_directories(cpp-algorithms
     INTERFACE
@@ -44,14 +43,15 @@ target_include_directories(cpp-algorithms
         $<INSTALL_INTERFACE:${cpp_algorithms_cmake_code_dir_INSTALL_INCLUDEDIR}>
 )
 
-include("install")
-
-include("create-package")
-
 if(BUILD_UNIT_TESTS)
     enable_testing()
 endif()
 
+add_subdirectory("concepts")
 add_subdirectory("math")
 add_subdirectory("search")
 add_subdirectory("type_traits")
+
+include("install")
+
+include("create-package")

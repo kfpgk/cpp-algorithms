@@ -1,3 +1,20 @@
+target_sources(cpp-algorithms
+    INTERFACE
+        FILE_SET HEADERS
+        BASE_DIRS "${CMAKE_SOURCE_DIR}"
+        FILES
+            "AlmostEqual.hpp"
+            "AlmostEqual.tpp"
+            "AlmostGreater.hpp"
+            "AlmostGreater.tpp"
+            "AlmostLess.hpp"
+            "AlmostLess.tpp"
+            "Epsilon.hpp"
+            "Epsilon.tpp"
+            "EpsilonBasedComparator.hpp"
+            "EpsilonBasedComparator.tpp"
+)
+
 if(BUILD_UNIT_TESTS)
     enable_testing()
 

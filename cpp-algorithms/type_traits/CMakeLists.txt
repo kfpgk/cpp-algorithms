@@ -1,3 +1,12 @@
+target_sources(cpp-algorithms
+    INTERFACE
+        FILE_SET HEADERS
+        BASE_DIRS "${CMAKE_SOURCE_DIR}"
+        FILES
+            "GetPrimitiveRep.hpp"
+            "GetPrimitiveRep.tpp"
+)
+
 if(BUILD_UNIT_TESTS)
     enable_testing()
 
